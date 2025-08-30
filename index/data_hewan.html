@@ -1,0 +1,151 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Data Hewan - MYZOO</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body { font-family: Arial; text-align: center; background: #f1f8e9; }
+        h1 { color: #2e7d32; }
+        table { margin: 20px auto; border-collapse: collapse; width: 90%; background: #fff; }
+        th, td { padding: 10px; border: 1px solid #ccc; }
+        th { background: #81c784; }
+        a.btn { padding: 6px 12px; background: #4caf50; color: white; text-decoration: none; border-radius: 6px; margin: 2px; display: inline-block; }
+        a.delete { background: #e53935; }
+        a.edit { background: #ffb300; }
+        a.print { background: #41ca63ff; }
+    </style>
+</head>
+<body>
+    <h1>🦁 Data Hewan di MYZOO</h1>
+    <a href="tambah_hewan.php" class="btn">+ Tambah Hewan</a>
+    <a href="cetak_hewan.php" target="_blank" class="btn print">🖨️ Cetak</a>
+    <table>
+        <tr>
+            <th>Kode</th><th>Nama</th><th>Spesies</th><th>Jenis</th><th>Umur</th><th>Kandang</th><th>Aksi</th>
+        </tr>
+                <tr>
+            <td>123</td>
+            <td>santi</td>
+            <td>kancil</td>
+            <td>mamalia</td>
+            <td>8 th</td>
+            <td>013</td>
+            <td>
+                <a href="edit_hewan.php?id=123" class="btn edit">✏️ Edit</a>
+                <a href="hapus_hewan.php?id=123" class="btn delete" onclick="return confirm('Yakin ingin menghapus data ini?')">🗑️ Hapus</a>
+            </td>
+        </tr>
+                <tr>
+            <td>H002</td>
+            <td>Molly</td>
+            <td>Canis lupus</td>
+            <td>Mamalia</td>
+            <td>3 th</td>
+            <td>K02</td>
+            <td>
+                <a href="edit_hewan.php?id=H002" class="btn edit">✏️ Edit</a>
+                <a href="hapus_hewan.php?id=H002" class="btn delete" onclick="return confirm('Yakin ingin menghapus data ini?')">🗑️ Hapus</a>
+            </td>
+        </tr>
+                <tr>
+            <td>H003</td>
+            <td>Chico</td>
+            <td>Ara ararauna</td>
+            <td>Burung</td>
+            <td>2 th</td>
+            <td>K05</td>
+            <td>
+                <a href="edit_hewan.php?id=H003" class="btn edit">✏️ Edit</a>
+                <a href="hapus_hewan.php?id=H003" class="btn delete" onclick="return confirm('Yakin ingin menghapus data ini?')">🗑️ Hapus</a>
+            </td>
+        </tr>
+                <tr>
+            <td>H004</td>
+            <td>Nala</td>
+            <td>Panthera pardus</td>
+            <td>Mamalia</td>
+            <td>4 th</td>
+            <td>K03</td>
+            <td>
+                <a href="edit_hewan.php?id=H004" class="btn edit">✏️ Edit</a>
+                <a href="hapus_hewan.php?id=H004" class="btn delete" onclick="return confirm('Yakin ingin menghapus data ini?')">🗑️ Hapus</a>
+            </td>
+        </tr>
+                <tr>
+            <td>H005</td>
+            <td>Dodo</td>
+            <td>Equus caballus</td>
+            <td>Mamalia</td>
+            <td>6 th</td>
+            <td>K04</td>
+            <td>
+                <a href="edit_hewan.php?id=H005" class="btn edit">✏️ Edit</a>
+                <a href="hapus_hewan.php?id=H005" class="btn delete" onclick="return confirm('Yakin ingin menghapus data ini?')">🗑️ Hapus</a>
+            </td>
+        </tr>
+                <tr>
+            <td>H006</td>
+            <td>Kiki</td>
+            <td>Macaca fascicularis</td>
+            <td>Mamalia</td>
+            <td>2 th</td>
+            <td>K06</td>
+            <td>
+                <a href="edit_hewan.php?id=H006" class="btn edit">✏️ Edit</a>
+                <a href="hapus_hewan.php?id=H006" class="btn delete" onclick="return confirm('Yakin ingin menghapus data ini?')">🗑️ Hapus</a>
+            </td>
+        </tr>
+                <tr>
+            <td>H007</td>
+            <td>Rango</td>
+            <td>Varanus salvator</td>
+            <td>Reptil</td>
+            <td>3 th</td>
+            <td>K07</td>
+            <td>
+                <a href="edit_hewan.php?id=H007" class="btn edit">✏️ Edit</a>
+                <a href="hapus_hewan.php?id=H007" class="btn delete" onclick="return confirm('Yakin ingin menghapus data ini?')">🗑️ Hapus</a>
+            </td>
+        </tr>
+                <tr>
+            <td>H008</td>
+            <td>Bella</td>
+            <td>Felis catus</td>
+            <td>Mamalia</td>
+            <td>1 th</td>
+            <td>K08</td>
+            <td>
+                <a href="edit_hewan.php?id=H008" class="btn edit">✏️ Edit</a>
+                <a href="hapus_hewan.php?id=H008" class="btn delete" onclick="return confirm('Yakin ingin menghapus data ini?')">🗑️ Hapus</a>
+            </td>
+        </tr>
+                <tr>
+            <td>H009</td>
+            <td>Max</td>
+            <td>Ursus arctos</td>
+            <td>Mamalia</td>
+            <td>7 th</td>
+            <td>K09</td>
+            <td>
+                <a href="edit_hewan.php?id=H009" class="btn edit">✏️ Edit</a>
+                <a href="hapus_hewan.php?id=H009" class="btn delete" onclick="return confirm('Yakin ingin menghapus data ini?')">🗑️ Hapus</a>
+            </td>
+        </tr>
+                <tr>
+            <td>H010</td>
+            <td>Coco</td>
+            <td>Psittacus erithacus</td>
+            <td>Burung</td>
+            <td>2 th</td>
+            <td>K10</td>
+            <td>
+                <a href="edit_hewan.php?id=H010" class="btn edit">✏️ Edit</a>
+                <a href="hapus_hewan.php?id=H010" class="btn delete" onclick="return confirm('Yakin ingin menghapus data ini?')">🗑️ Hapus</a>
+            </td>
+        </tr>
+            </table>
+    <br>
+    <a href="dashboard.php" class="btn">⬅️ Kembali ke Dashboard</a>
+</body>
+</html>
